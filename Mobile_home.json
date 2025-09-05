@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "county": "Charlotte",
+  "permitType": "MOBILE_HOME",
+  "templates": [
+    {
+      "title": "Mobile/Manufactured Home — Core Submittal",
+      "order": 0,
+      "items": [
+        { "label": "Application Package for Mobile/Manufactured Home Permit", "required": true, "order": 0 },
+        { "label": "Notice of Commencement (signed & recorded if contract > $5,000)", "required": true, "order": 1 },
+        { "label": "Drawings/Plans/Engineering: HUD Wind Zone 3 compliance, foundation & stair plans", "required": true, "order": 2 },
+        { "label": "Drainage/Site Plan with setbacks, elevations, ROW driveway", "required": true, "order": 3 },
+        { "label": "Survey (current, signed & sealed)", "required": true, "order": 4 },
+        { "label": "Drainage Survey (As-Built, post-construction elevations)", "required": true, "order": 5 },
+        { "label": "Tree Permit Application Package (if removing trees)", "required": false, "order": 6 },
+        { "label": "No Public Utility Structures On-Site Affidavit", "required": true, "order": 7 },
+        { "label": "Fire Hydrant Accessibility/Location Affidavit", "required": true, "order": 8 },
+        { "label": "Public Sewer, Private Septic & Water Service Affidavit", "required": true, "order": 9 },
+        { "label": "Subcontractor Worksheet (if using subs for MEP/Roof)", "required": false, "order": 10 },
+        { "label": "CCU Utility Application OR State FDOH Septic Permit OR Utility Company Letter", "required": true, "order": 11 },
+        { "label": "Elevation Certificate (Final, if property in SFHA)", "required": false, "order": 12 },
+        { "label": "No Impact Certification (if encroaching regulatory floodway)", "required": false, "order": 13 },
+        { "label": "Pre-Application Fee ($200 at application)", "required": true, "order": 14 }
+      ]
+    }
+  ]
+}

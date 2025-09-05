@@ -1,0 +1,35 @@
+county,permitType,templateTitle,itemLabel,required,order
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Application for Construction Permit form (notarized),true,0
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Owner/Builder Statement (if owner acts as contractor),true,1
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Notice of Commencement (recorded before first inspection),true,2
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Subcontractor Worksheet (signed by all subcontractors),true,3
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Fire Hydrant Affidavit (owner signed and notarized),true,4
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Sewer/Septic Affidavit (signed, notarized, with provider info),true,5
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Septic System Permit (if sewer unavailable; Health Dept. approved),false,6
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Public Utility Affidavit (location of existing utilities),true,7
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Surveys (2, signed & sealed, <1 year old, with flood zone/panel info),true,8
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Tree Preservation/Removal forms with site plan,true,9
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Site Plans (3, signed & sealed, setbacks & ROW culvert info),true,10
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Drainage Plans (2, with ground/building elevations),true,11
+Charlotte,BUILDING,Single Family Residence — Core Submittal,1 & 2 Family Data Summary Sheet (2, signed by structural designer),true,12
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Building Plans (2, signed & sealed, per Florida Building Code),true,13
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Product Approvals (windows, doors, shutters, soffits, siding, roof covering),true,14
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Truss Layouts (2, reviewed/approved by structural designer),true,15
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Energy Forms (2, per Energy Conservation Code),true,16
+Charlotte,BUILDING,Single Family Residence — Core Submittal,New Residential Utility Service Application (Form CCU-F003),true,17
+Charlotte,BUILDING,Single Family Residence — Core Submittal,Pre-Application Fee ($150, due at submittal),true,18
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Application Package for Mobile/Manufactured Home Permit,true,0
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Notice of Commencement (signed & recorded if contract > $5,000),true,1
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Drawings/Plans/Engineering: HUD Wind Zone 3 compliance, foundation & stair plans,true,2
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Drainage/Site Plan with setbacks, elevations, ROW driveway,true,3
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Survey (current, signed & sealed),true,4
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Drainage Survey (As-Built, post-construction elevations),true,5
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Tree Permit Application Package (if removing trees),false,6
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,No Public Utility Structures On-Site Affidavit,true,7
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Fire Hydrant Accessibility/Location Affidavit,true,8
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Public Sewer, Private Septic & Water Service Affidavit,true,9
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Subcontractor Worksheet (if using subs for MEP/Roof),false,10
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,CCU Utility Application OR State FDOH Septic Permit OR Utility Company Letter,true,11
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Elevation Certificate (Final, if property in SFHA),false,12
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,No Impact Certification (if encroaching regulatory floodway),false,13
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Pre-Application Fee ($200 at application),true,14

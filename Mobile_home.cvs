@@ -1,0 +1,16 @@
+county,permitType,templateTitle,itemLabel,required,order
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Application Package for Mobile/Manufactured Home Permit,true,0
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Notice of Commencement (signed & recorded if contract > $5,000),true,1
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Drawings/Plans/Engineering: HUD Wind Zone 3 compliance, foundation & stair plans,true,2
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Drainage/Site Plan with setbacks, elevations, ROW driveway,true,3
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Survey (current, signed & sealed),true,4
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Drainage Survey (As-Built, post-construction elevations),true,5
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Tree Permit Application Package (if removing trees),false,6
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,No Public Utility Structures On-Site Affidavit,true,7
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Fire Hydrant Accessibility/Location Affidavit,true,8
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Public Sewer, Private Septic & Water Service Affidavit,true,9
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Subcontractor Worksheet (if using subs for MEP/Roof),false,10
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,CCU Utility Application OR State FDOH Septic Permit OR Utility Company Letter,true,11
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Elevation Certificate (Final, if property in SFHA),false,12
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,No Impact Certification (if encroaching regulatory floodway),false,13
+Charlotte,MOBILE_HOME,Mobile/Manufactured Home — Core Submittal,Pre-Application Fee ($200 at application),true,14
